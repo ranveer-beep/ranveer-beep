@@ -1,4 +1,4 @@
-<h1 align="center">hey, i'm Ranveer 👋</h1>
+<h1 align="center">Hey, i'm Ranveer 👋</h1>
 
 <p align="center">
   CS + Econ @ Boston University · building things that ship
